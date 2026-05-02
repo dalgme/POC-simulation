@@ -1,0 +1,32 @@
+{
+  "name": "marketshield-ai-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test.js",
+    "validate": "npm run lint && npm run typecheck && npm run test && npm run build",
+    "validate:stage": "npm run validate && npm run test:smoke",
+    "test:smoke": "node scripts/smoke-test.js",
+    "report:stage": "node scripts/write-stage-report.js",
+    "test:migration": "node scripts/migration-test.js"
+  },
+  "dependencies": {
+    "next": "15.3.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/node": "22.15.21",
+    "@types/react": "19.1.2",
+    "@types/react-dom": "19.1.2",
+    "eslint": "9.26.0",
+    "eslint-config-next": "15.3.0"
+  }
+}

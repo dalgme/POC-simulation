@@ -1,0 +1,14 @@
+:root { color-scheme: dark; }
+body { margin:0; font-family: Inter, system-ui, sans-serif; background:#0b1530; color:#e6eefc; }
+.container { max-width: 1120px; margin: 0 auto; padding: 24px; }
+.card { background: linear-gradient(180deg,#122347,#0f1e3d); border:1px solid #284679; border-radius:14px; padding:16px; }
+.badge { display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:600; }
+.badge.free { background:#17396b; color:#a7ceff; }
+.badge.pro { background:#3d245f; color:#d7b7ff; }
+.grid { display:grid; gap:16px; }
+.grid.two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.small { color:#9db5de; font-size:13px; }
+input, textarea, select { width:100%; margin-top:6px; background:#0b1530; color:#e6eefc; border:1px solid #34558b; border-radius:8px; padding:10px; }
+label { font-size:14px; color:#c6d9fa; }
+button { background:#24539a; color:white; border:none; border-radius:8px; padding:10px 14px; cursor:pointer; }
+button:disabled { opacity:.5; cursor:not-allowed; }

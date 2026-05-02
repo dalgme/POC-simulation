@@ -1,0 +1,20 @@
+[
+  {
+    "country": "Japan",
+    "industry": "Beauty",
+    "insight_text": "초기 구매는 보증/환불 정책의 명확성에 크게 반응한다.",
+    "source_type": "community",
+    "signals": ["community thread", "pilot interview"],
+    "source_refs": ["community://jp-beauty-thread", "interview://pilot-1"],
+    "created_at": "2026-05-02"
+  },
+  {
+    "country": "Japan",
+    "industry": "Beauty",
+    "insight_text": "광고 문구보다 실제 사용자 후기의 신뢰가 전환에 더 영향.",
+    "source_type": "review",
+    "signals": ["review aggregation", "market note"],
+    "source_refs": ["review://jp-beauty", "note://market-brief"],
+    "created_at": "2026-04-28"
+  }
+]
